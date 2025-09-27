@@ -2,6 +2,12 @@
   "expo": {
     "name": "Waqt-Mobile",
     "slug": "Waqt-Mobile",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "android": {
+      "package": "com.saadixl.WaqtMobile"
+    },
+    "ios": {
+      "bundleIdentifier": "com.saadixl.WaqtMobile"
+    }
   }
 }

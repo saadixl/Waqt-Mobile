@@ -1,4 +1,4 @@
-package com.waqtmobile
+package com.saadixl.WaqtMobile
 
 import android.os.Build
 import android.os.Bundle
